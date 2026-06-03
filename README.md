@@ -5,21 +5,21 @@ This project demonstrates the use of Python fundamentals such as variables, func
 conditional statements, and the random module.
 
 Features
-- Generates random fake news headlines
-- Simple and user-friendly interface
-- Uses Python's random module
-- Beginner-friendly project
+1 Generates random fake news headlines
+2 Simple and user-friendly interface
+3 Uses Python's random module
+4 Beginner-friendly project
 
 Technologies Used
-- Python
+ Python
   
 Concepts Covered
-- Variables
-- Functions
-- Conditional Statements
-- Loops
-- Random Module
-- User Input
+1 Variables
+2 Functions
+3 Conditional Statements
+4 Loops
+5 Random Module
+6 User Input
 
 How to Run
 1. Download or clone this repository.
